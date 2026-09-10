@@ -1,25 +1,26 @@
-import logo from './logo.svg';
-import './App.css';
+import React from "react";
+import { Navbar } from "./components/portfolio/Navbar";
+import { HeroSection } from "./components/portfolio/HeroSection";
+import { ProjectsSection } from "./components/portfolio/ProjectsSection";
+import { SkillsSection } from "./components/portfolio/SkillsSection";
+import { ExperienceSection } from "./components/portfolio/ExperienceSection";
+import { ContactSection } from "./components/portfolio/ContactSection";
+import { Footer } from "./components/portfolio/Footer";
 
-function App() {
+const App = () => {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="min-h-screen bg-background text-foreground flex flex-col selection:bg-primary/20 selection:text-primary">
+      <Navbar />
+      <main className="flex-grow">
+        <HeroSection />
+        <ProjectsSection />
+        <SkillsSection />
+        <ExperienceSection />
+        <ContactSection />
+      </main>
+      <Footer />
     </div>
   );
-}
+};
 
 export default App;
