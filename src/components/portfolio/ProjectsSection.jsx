@@ -115,32 +115,6 @@ export const ProjectsSection = () => {
                   </div>
 
                   {/* Actions / Links Footer */}
-                  <CardFooter className="pt-3 border-t border-border/50 justify-between">
-                    <div className="flex items-center gap-2">
-                      <a
-                        href={project.githubUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        aria-label="View Source Code"
-                      >
-                        <Button variant="outline" size="sm" className="h-8 gap-1.5 text-xs">
-                          <GithubIcon className="h-3.5 w-3.5" />
-                          Source
-                        </Button>
-                      </a>
-                      <a
-                        href={project.liveUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        aria-label="Launch Live Application"
-                      >
-                        <Button size="sm" className="h-8 gap-1.5 text-xs">
-                          <ExternalLink className="h-3.5 w-3.5" />
-                          Live Demo
-                        </Button>
-                      </a>
-                    </div>
-                  </CardFooter>
                 </Card>
               ))}
             </div>
